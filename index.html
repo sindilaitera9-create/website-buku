@@ -1,0 +1,708 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Panduan Canva FarmQuest</title>
+
+<style>
+
+/* ================= RESET ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f8f3ed;
+    color: #30283b;
+    line-height: 1.7;
+}
+
+/* ================= NAVBAR ================= */
+header {
+    background: #30283b;
+    color: white;
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #e5a46b;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 18px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #e5a46b;
+}
+
+/* ================= BERANDA ================= */
+.hero {
+    min-height: 600px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 70px 9%;
+    gap: 40px;
+    background: linear-gradient(120deg, #e8d5c4, #f8f3ed);
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.hero-content h1 {
+    font-size: 43px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero-content h1 span {
+    color: #bd7746;
+}
+
+.hero-content p {
+    color: #625965;
+    margin-bottom: 25px;
+}
+
+.btn {
+    display: inline-block;
+    background: #30283b;
+    color: white;
+    padding: 13px 25px;
+    border-radius: 7px;
+    text-decoration: none;
+}
+
+.btn:hover {
+    background: #bd7746;
+}
+
+.hero-image img {
+    width: 330px;
+    max-width: 100%;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px #0003;
+}
+
+/* ================= SECTION ================= */
+section {
+    padding: 75px 9%;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-title h2 {
+    font-size: 32px;
+    color: #30283b;
+}
+
+.section-title p {
+    color: #857982;
+}
+
+/* ================= IDENTITAS ================= */
+.identity {
+    background: white;
+}
+
+.identity-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.identity-card {
+    background: #f8f3ed;
+    padding: 25px;
+    border-radius: 10px;
+    border-left: 5px solid #bd7746;
+}
+
+.identity-card h3 {
+    color: #bd7746;
+    margin-bottom: 10px;
+}
+
+/* ================= PENYUSUNAN ================= */
+.preparation {
+    background: #eee2d6;
+}
+
+.preparation-box {
+    background: white;
+    padding: 35px;
+    max-width: 950px;
+    margin: auto;
+    border-radius: 12px;
+}
+
+.preparation-box h3 {
+    color: #bd7746;
+    margin: 18px 0 8px;
+}
+
+/* ================= RINGKASAN ================= */
+.summary {
+    background: white;
+}
+
+.summary-box {
+    max-width: 950px;
+    margin: auto;
+    text-align: justify;
+}
+
+.summary-box p {
+    margin-bottom: 17px;
+}
+
+/* ================= MANFAAT ================= */
+.benefits {
+    background: #30283b;
+}
+
+.benefits .section-title h2,
+.benefits .section-title p {
+    color: white;
+}
+
+.benefit-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.benefit-card {
+    background: #44394f;
+    color: white;
+    padding: 30px 20px;
+    border-radius: 12px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.benefit-card:hover {
+    transform: translateY(-8px);
+    background: #594963;
+}
+
+.benefit-card .icon {
+    font-size: 40px;
+    margin-bottom: 12px;
+}
+
+/* ================= REVIEW ================= */
+.review {
+    background: #f8f3ed;
+}
+
+.review-box {
+    max-width: 950px;
+    margin: auto;
+    background: white;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px #0001;
+}
+
+.review-box h3 {
+    color: #bd7746;
+    margin: 20px 0 10px;
+}
+
+.review-box ul {
+    padding-left: 25px;
+}
+
+/* ================= GALERI ================= */
+.gallery {
+    background: white;
+    text-align: center;
+}
+
+.gallery img {
+    width: 300px;
+    max-width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px #0003;
+}
+
+/* ================= KONTAK ================= */
+.contact {
+    background: #eee2d6;
+    text-align: center;
+}
+
+.contact-box {
+    max-width: 650px;
+    margin: auto;
+}
+
+.contact-box p {
+    margin: 12px;
+}
+
+/* ================= FOOTER ================= */
+footer {
+    background: #30283b;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+footer p {
+    font-size: 14px;
+}
+
+/* ================= RESPONSIVE ================= */
+@media(max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 0;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-content h1 {
+        font-size: 31px;
+    }
+
+    .identity-container,
+    .benefit-container {
+        grid-template-columns: 1fr;
+    }
+
+    section {
+        padding: 55px 6%;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<header>
+
+    <div class="logo">
+        Farm<span>Quest</span>
+    </div>
+
+    <nav>
+        <a href="#beranda">Beranda</a>
+        <a href="#identitas">Identitas</a>
+        <a href="#penyusunan">Penyusunan</a>
+        <a href="#ringkasan">Ringkasan</a>
+        <a href="#review">Review</a>
+        <a href="#galeri">Galeri</a>
+        <a href="#kontak">Kontak</a>
+    </nav>
+
+</header>
+
+
+<!-- ================= BERANDA ================= -->
+
+<section class="hero" id="beranda">
+
+    <div class="hero-content">
+
+        <h1>
+            Panduan Canva untuk
+            Pembuatan Media Pembelajaran
+            <span>FarmQuest</span>
+        </h1>
+
+        <p>
+            Buku panduan pembuatan media pembelajaran
+            menggunakan Canva bagi guru SMK Negeri 7
+            Maluku Barat Daya.
+        </p>
+
+        <a href="#identitas" class="btn">
+            Baca Selengkapnya
+        </a>
+
+    </div>
+
+    <div class="hero-image">
+
+        <img src="cover-farmquest.jpeg"
+        alt="Sampul Buku FarmQuest">
+
+    </div>
+
+</section>
+
+
+<!-- ================= IDENTITAS BUKU ================= -->
+
+<section class="identity" id="identitas">
+
+    <div class="section-title">
+
+        <h2>Identitas Buku</h2>
+
+        <p>Informasi umum buku Panduan Canva FarmQuest</p>
+
+    </div>
+
+    <div class="identity-container">
+
+        <div class="identity-card">
+            <h3>📖 Judul Buku</h3>
+            <p>
+                Panduan Canva untuk Pembuatan Media
+                Pembelajaran FarmQuest
+            </p>
+        </div>
+
+        <div class="identity-card">
+            <h3>✍️ Penyusun</h3>
+            <p>
+                Tim PKM PSDKU MBD
+                Universitas Pattimura
+            </p>
+        </div>
+
+        <div class="identity-card">
+            <h3>🏫 Sasaran Pembaca</h3>
+            <p>
+                Guru SMK Negeri 7 Maluku Barat Daya
+            </p>
+        </div>
+
+        <div class="identity-card">
+            <h3>💰 Sumber Pendanaan</h3>
+            <p>
+                DPPM Kemdiktisaintek 2025
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= PENYUSUNAN ================= -->
+
+<section class="preparation" id="penyusunan">
+
+    <div class="section-title">
+
+        <h2>Penyusunan Buku</h2>
+
+        <p>Latar belakang dan tujuan penyusunan buku</p>
+
+    </div>
+
+    <div class="preparation-box">
+
+        <h3>1. Tim Penyusun</h3>
+
+        <p>
+            Buku ini disusun oleh Tim PKM PSDKU MBD
+            Universitas Pattimura sebagai salah satu
+            bentuk pengembangan media pembelajaran
+            berbasis teknologi digital.
+        </p>
+
+        <h3>2. Tujuan Penyusunan</h3>
+
+        <p>
+            Memberikan panduan kepada guru dalam
+            memanfaatkan Canva untuk membuat media
+            pembelajaran FarmQuest.
+        </p>
+
+        <h3>3. Sasaran Penyusunan</h3>
+
+        <p>
+            Buku ini ditujukan bagi guru SMK Negeri 7
+            Maluku Barat Daya agar dapat mengenal
+            pemanfaatan Canva dalam kegiatan pembelajaran.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- ================= RINGKASAN ================= -->
+
+<section class="summary" id="ringkasan">
+
+    <div class="section-title">
+
+        <h2>Ringkasan Buku</h2>
+
+        <p>Gambaran umum isi buku FarmQuest</p>
+
+    </div>
+
+    <div class="summary-box">
+
+        <p>
+            Buku Panduan Canva untuk Pembuatan Media
+            Pembelajaran FarmQuest merupakan buku panduan
+            yang diperuntukkan bagi guru SMK Negeri 7
+            Maluku Barat Daya.
+        </p>
+
+        <p>
+            Buku ini membahas pemanfaatan Canva sebagai
+            salah satu aplikasi desain digital yang dapat
+            digunakan untuk mengembangkan media pembelajaran.
+            Canva memberikan kesempatan bagi guru untuk
+            membuat desain pembelajaran yang kreatif,
+            menarik, dan komunikatif.
+        </p>
+
+        <p>
+            Melalui panduan ini, guru diharapkan mampu
+            mengenal dan memanfaatkan teknologi digital
+            dalam mengembangkan media pembelajaran
+            FarmQuest.
+        </p>
+
+        <p>
+            Dengan demikian, buku ini diharapkan dapat
+            menjadi salah satu sumber pendukung dalam
+            meningkatkan kreativitas dan inovasi guru
+            dalam proses pembelajaran.
+        </p>
+
+        <p>
+            <b>Catatan:</b> Ringkasan ini merupakan gambaran
+            berdasarkan informasi pada sampul buku.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- ================= MANFAAT ================= -->
+
+<section class="benefits">
+
+    <div class="section-title">
+
+        <h2>Manfaat Buku</h2>
+
+        <p>Manfaat yang diharapkan dari penggunaan buku</p>
+
+    </div>
+
+    <div class="benefit-container">
+
+        <div class="benefit-card">
+
+            <div class="icon">🎨</div>
+
+            <h3>Kreativitas</h3>
+
+            <p>
+                Membantu guru mengembangkan kreativitas
+                dalam membuat media pembelajaran.
+            </p>
+
+        </div>
+
+        <div class="benefit-card">
+
+            <div class="icon">💻</div>
+
+            <h3>Teknologi Digital</h3>
+
+            <p>
+                Mengenalkan penggunaan teknologi digital
+                dalam kegiatan pendidikan.
+            </p>
+
+        </div>
+
+        <div class="benefit-card">
+
+            <div class="icon">📚</div>
+
+            <h3>Inovasi Pendidikan</h3>
+
+            <p>
+                Mendorong pengembangan media pembelajaran
+                yang lebih inovatif.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= REVIEW ================= -->
+
+<section class="review" id="review">
+
+    <div class="section-title">
+
+        <h2>Review Buku</h2>
+
+        <p>Ulasan terhadap buku Panduan Canva FarmQuest</p>
+
+    </div>
+
+    <div class="review-box">
+
+        <h3>Gambaran Umum</h3>
+
+        <p>
+            Buku ini mengangkat tema yang menarik dan
+            relevan dengan perkembangan teknologi pendidikan.
+            Pemanfaatan Canva sebagai aplikasi desain digital
+            menjadi salah satu pendekatan untuk mendukung
+            kreativitas guru dalam membuat media pembelajaran.
+        </p>
+
+        <h3>Kelebihan Buku</h3>
+
+        <ul>
+            <li>Memiliki tema yang relevan dengan pendidikan digital.</li>
+            <li>Ditujukan kepada guru sebagai sasaran pengguna.</li>
+            <li>Mengangkat pemanfaatan Canva dalam pembelajaran.</li>
+            <li>Berpotensi membantu guru mengembangkan kreativitas.</li>
+        </ul>
+
+        <h3>Kekurangan dan Saran</h3>
+
+        <ul>
+            <li>Perlu contoh penggunaan Canva secara bertahap.</li>
+            <li>Perlu ilustrasi atau gambar pendukung yang jelas.</li>
+            <li>Perlu contoh hasil media pembelajaran FarmQuest.</li>
+        </ul>
+
+        <h3>Kesimpulan</h3>
+
+        <p>
+            Secara umum, berdasarkan informasi pada sampul,
+            buku ini memiliki tujuan yang baik dalam mendukung
+            pemanfaatan teknologi digital di bidang pendidikan.
+            Buku ini berpotensi menjadi panduan bagi guru
+            untuk mengembangkan media pembelajaran yang
+            kreatif dan inovatif. Penilaian menyeluruh
+            memerlukan pembacaan isi buku.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- ================= GALERI ================= -->
+
+<section class="gallery" id="galeri">
+
+    <div class="section-title">
+
+        <h2>Galeri Buku</h2>
+
+        <p>Sampul buku Panduan Canva FarmQuest</p>
+
+    </div>
+
+    <img src="cover-farmquest.jpeg"
+    alt="Cover Buku FarmQuest">
+
+</section>
+
+
+<!-- ================= KONTAK ================= -->
+
+<section class="contact" id="kontak">
+
+    <div class="section-title">
+
+        <h2>Informasi Penyusun</h2>
+
+        <p>Tim PKM PSDKU MBD Universitas Pattimura</p>
+
+    </div>
+
+    <div class="contact-box">
+
+        <p><b>Institusi:</b> Universitas Pattimura</p>
+
+        <p><b>Unit:</b> PSDKU Maluku Barat Daya</p>
+
+        <p><b>Sasaran:</b> Guru SMK Negeri 7 Maluku Barat Daya</p>
+
+        <p><b>Tahun Pendanaan:</b> 2025</p>
+
+    </div>
+
+</section>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <p>
+        © 2026 Website Buku Panduan Canva FarmQuest
+    </p>
+
+    <p>
+        Tim PKM PSDKU MBD Universitas Pattimura
+    </p>
+    
+    <p>Website ini dikembangkan oleh Sindi laitera</p>
+     
+    <p>Mata Kuliah Pemograman Web 2026</p>
+
+</footer>
+
+</body>
+</html>
